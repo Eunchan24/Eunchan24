@@ -7,7 +7,7 @@
 [![ORCID Badge](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=ORCID&logoColor=white)](https://orcid.org/0009-0005-3869-3345)
 
 ### Who Am I
-- 🧩 Knowledge Engineer at **Remember**, designing ontology-based knowledge graphs and GraphRAG systems for HR data
+- 🧩 AI Engineer at **Remember**, building knowledge graphs and AI agents for HR data
 - 🔬 Research interests: representation learning, ontology induction from embeddings, mechanistic interpretability
 - 🎓 M.E. in Computer Science and Engineering, Hanyang University (2026)
 <br><br>
@@ -20,7 +20,7 @@ Matryoshka embeddings encode a coarse-to-fine granularity gradient along their l
 <br><br>
 
 ### Experience
-- 🧠 Remember, Knowledge Engineer (2026.07~)
+- 🧠 Remember, AI Engineer (2026.07~)
 - 🔩 TIMWORK Inc., Machine Learning Engineer (2023.10~2026.06)
 - 🚪 The Matrix, Researcher (2022.03~2023.09)
 - 🔥 Deep In Sight, Research Engineer (2021.11~2022.03)
